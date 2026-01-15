@@ -25,7 +25,7 @@
 		"eslint-plugin-prettier": "^4.2.1",
 		"husky": "^8.0.1",
 		"lint-staged": "^13.0.3",
-		"next": "^12.2.0",
+		"next": "^14.2.32",
 		"prettier": "^2.7.1",
 		"processmd": "^4.6.3",
 		"standard": "^17.0.0"
