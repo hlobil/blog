@@ -62,7 +62,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["glob", "npm:8.0.3"],\
             ["husky", "npm:8.0.1"],\
             ["js-yaml", "npm:4.1.0"],\
-            ["katex", "npm:0.16.0"],\
+            ["katex", "npm:0.16.28"],\
             ["lint-staged", "npm:13.0.3"],\
             ["lodash", "npm:4.17.21"],\
             ["mobx", "npm:6.6.1"],\
@@ -4765,10 +4765,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["katex", [\
-        ["npm:0.16.0", {\
-          "packageLocation": "./.yarn/cache/katex-npm-0.16.0-99838f06c7-0e09452354.zip/node_modules/katex/",\
+        ["npm:0.16.28", {\
+          "packageLocation": "./.yarn/cache/katex-npm-0.16.28-7cc9d240c1-b30ce609fe.zip/node_modules/katex/",\
           "packageDependencies": [\
-            ["katex", "npm:0.16.0"],\
+            ["katex", "npm:0.16.28"],\
             ["commander", "npm:8.3.0"]\
           ],\
           "linkType": "HARD"\
@@ -5578,7 +5578,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["glob", "npm:8.0.3"],\
             ["husky", "npm:8.0.1"],\
             ["js-yaml", "npm:4.1.0"],\
-            ["katex", "npm:0.16.0"],\
+            ["katex", "npm:0.16.28"],\
             ["lint-staged", "npm:13.0.3"],\
             ["lodash", "npm:4.17.21"],\
             ["mobx", "npm:6.6.1"],\
